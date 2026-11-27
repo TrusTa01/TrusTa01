@@ -7,11 +7,11 @@
 </picture>
 -->
 
-<p align="right">
-  <img src="https://img.shields.io/badge/-%20-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Language"><a href="README.md"><img src="https://img.shields.io/badge/-English-30363d?style=for-the-badge" alt="English"></a><img src="https://img.shields.io/badge/-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-02569B?style=for-the-badge" alt="Русский">
-</p>
-
 # Юрий Боровиков
+
+<p>
+  <img src="https://img.shields.io/badge/-%20-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" height="36" alt="Language"><a href="README.md"><img src="https://img.shields.io/badge/-English-30363d?style=for-the-badge" height="36" alt="English"></a><img src="https://img.shields.io/badge/-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-02569B?style=for-the-badge" height="36" alt="Русский">
+</p>
 
 Flutter-разработчик, раньше занимался фронтендом. Делаю мобильные приложения целиком: интерфейс, архитектуру, бэкенд и деплой.
 
@@ -87,6 +87,6 @@ Flutter-разработчик, раньше занимался фронтенд
 <p align="center">
   <a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-yuriyborovikov.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=02569B" alt="Сайт"></a>
   <a href="https://t.me/yuriy_borovikov"><img src="https://img.shields.io/badge/Telegram-@yuriy__borovikov-0d1117?style=for-the-badge&logo=telegram&logoColor=white&labelColor=26A5E4" alt="Telegram"></a>
-  <a href="mailto:yuriy@yuriyborovikov.com"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-yuriy@yuriyborovikov.com-0d1117?style=for-the-badge&labelColor=6e40c9" alt="Почта: yuriy@yuriyborovikov.com"></a>
+  <a href="mailto:yuriy@yuriyborovikov.com"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-yuriy@yuriyborovikov.com-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cGF0aCBkPSJtMjIgNi0xMCA3TDIgNiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=6e40c9" alt="Почта: yuriy@yuriyborovikov.com"></a>
   <a href="https://hh.ru/resume/eb78d5d0ff1138d7290039ed1f6b7630347432"><img src="https://img.shields.io/badge/hh.ru-%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-0d1117?style=for-the-badge&labelColor=D6001C" alt="Резюме на hh.ru"></a>
 </p>

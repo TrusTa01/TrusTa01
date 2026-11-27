@@ -7,11 +7,11 @@
 </picture>
 -->
 
-<p align="right">
-  <img src="https://img.shields.io/badge/-%20-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Language"><img src="https://img.shields.io/badge/-English-02569B?style=for-the-badge" alt="English"><a href="README.ru.md"><img src="https://img.shields.io/badge/-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-30363d?style=for-the-badge" alt="Русский"></a>
-</p>
-
 # Yuriy Borovikov
+
+<p>
+  <img src="https://img.shields.io/badge/-%20-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" height="36" alt="Language"><img src="https://img.shields.io/badge/-English-02569B?style=for-the-badge" height="36" alt="English"><a href="README.ru.md"><img src="https://img.shields.io/badge/-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-30363d?style=for-the-badge" height="36" alt="Русский"></a>
+</p>
 
 Flutter developer with a frontend background. I build mobile apps end to end: UI, architecture, backend and deploy.
 
@@ -87,6 +87,6 @@ My main project is a [corporate messenger](https://github.com/TrusTa01/flutter-c
 <p align="center">
   <a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/Website-yuriyborovikov.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=02569B" alt="Website"></a>
   <a href="https://t.me/yuriy_borovikov"><img src="https://img.shields.io/badge/Telegram-@yuriy__borovikov-0d1117?style=for-the-badge&logo=telegram&logoColor=white&labelColor=26A5E4" alt="Telegram"></a>
-  <a href="mailto:yuriy@yuriyborovikov.com"><img src="https://img.shields.io/badge/Email-yuriy@yuriyborovikov.com-0d1117?style=for-the-badge&labelColor=6e40c9" alt="Email: yuriy@yuriyborovikov.com"></a>
+  <a href="mailto:yuriy@yuriyborovikov.com"><img src="https://img.shields.io/badge/Email-yuriy@yuriyborovikov.com-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cGF0aCBkPSJtMjIgNi0xMCA3TDIgNiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=6e40c9" alt="Email: yuriy@yuriyborovikov.com"></a>
   <a href="https://hh.ru/resume/eb78d5d0ff1138d7290039ed1f6b7630347432"><img src="https://img.shields.io/badge/hh.ru-Resume-0d1117?style=for-the-badge&labelColor=D6001C" alt="Resume on hh.ru"></a>
 </p>
