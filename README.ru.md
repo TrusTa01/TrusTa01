@@ -65,10 +65,10 @@ Flutter-разработчик, раньше занимался фронтенд
 <a href="https://trusta01.github.io/react-express-garden-shop/"><img src="https://img.shields.io/badge/demo-live-0969da?style=flat-square&labelColor=30363d" height="24" alt="Демо"></a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/TrusTa01/portfolio-website">Сайт-портфолио</a></h3>
-<p>Мой сайт на русском и английском, сделан на Astro и строгом TypeScript.</p>
-<img src="https://img.shields.io/badge/FOCUS-WEB%20%7C%20I18N-0d1117?style=for-the-badge&labelColor=9333ea" height="32" alt="Фокус: веб, локализация"><br>
-<a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/site-yuriyborovikov.com-0969da?style=flat-square&labelColor=30363d" height="24" alt="yuriyborovikov.com"></a>
+<h3><a href="https://github.com/TrusTa01/flutter-practice">Практика по Flutter</a></h3>
+<p>Темы по Dart и Flutter, которые я разобрал, по ветке на тему: управление состоянием, навигация, сеть, локализация и тесты.</p>
+<img src="https://img.shields.io/badge/FOCUS-LEARNING%20LOG%20%7C%20FLUTTER-0d1117?style=for-the-badge&labelColor=9333ea" height="32" alt="Фокус: учебный журнал, Flutter"><br>
+<img src="https://img.shields.io/badge/topic%20branches-21-0969da?style=flat-square&labelColor=30363d" height="24" alt="21 тематическая ветка">
 </td>
 </tr>
 </table>
