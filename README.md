@@ -11,7 +11,7 @@
 
 Flutter developer with a frontend background. I build mobile apps end to end: UI, architecture, backend and deploy.
 
-My main project is a corporate messenger that runs in production. I built it alone, from the Flutter client and native Kotlin plugins to the Supabase backend on the company's own servers.
+My main project is a [corporate messenger](https://github.com/TrusTa01/flutter-corporate-messenger) that runs in production. I built it alone, from the Flutter client and native Kotlin plugins to the Supabase backend on the company's own servers.
 
 💼 **Open to offers** for Flutter developer roles.
 
