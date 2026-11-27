@@ -7,11 +7,11 @@
 </picture>
 -->
 
+# Yuriy Borovikov
+
 <p>
   <img src="assets/lang/seg-en-on.svg" alt="English"><a href="README.ru.md"><img src="assets/lang/seg-ru-off.svg" alt="Русский"></a>
 </p>
-
-# Yuriy Borovikov
 
 
 Flutter developer with a frontend background. I build mobile apps end to end: UI, architecture, backend and deploy.

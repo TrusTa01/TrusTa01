@@ -7,11 +7,11 @@
 </picture>
 -->
 
+# Юрий Боровиков
+
 <p>
   <a href="README.md"><img src="assets/lang/seg-en-off.svg" alt="English"></a><img src="assets/lang/seg-ru-on.svg" alt="Русский">
 </p>
-
-# Юрий Боровиков
 
 
 Flutter-разработчик, раньше занимался фронтендом. Делаю мобильные приложения целиком: интерфейс, архитектуру, бэкенд и деплой.
