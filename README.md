@@ -17,25 +17,72 @@ My main project is a corporate messenger that runs in production. I built it alo
 
 **English** · [Русский](README.ru.md)
 
-### Projects
+## Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Corporate messenger](https://github.com/TrusTa01/flutter-corporate-messenger) | White-label messenger: one codebase, a separate Android app per company branch. Encrypted messages, WebRTC calls. Case study, code is private | Flutter, BLoC, Kotlin, Supabase, PostgreSQL, WebRTC, Vault |
-| [Google Play clone](https://github.com/TrusTa01/GooglePlay-clone-flutter) | Google Play Store recreated in Flutter, with an offline-first cache and a storefront layout driven by server config | Flutter, Riverpod, Supabase, Drift |
-| [Auth module](https://github.com/TrusTa01/flutter-shelf-auth-module) | Sign-up and sign-in: a Flutter client and my own Dart backend, started with one Docker Compose command | Flutter, Cubit, shelf, PostgreSQL, Docker |
-| [Job search assistant](https://github.com/TrusTa01/job-finder-bot) | Watches job sources, screens vacancies with an LLM, drafts cover letters and reports to Telegram | Python, SQLite, LLM, Telegram bot |
-| [Garden shop](https://github.com/TrusTa01/react-express-garden-shop) | Online store with a catalog, cart and checkout. [Live demo](https://trusta01.github.io/react-express-garden-shop/) | React, Redux Toolkit, Express, SQLite |
+<table>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/TrusTa01/flutter-corporate-messenger">Corporate messenger</a></b><br>
+<sub>White-label messenger: one codebase, a separate Android app per company branch. Encrypted messages, WebRTC calls.</sub><br><br>
+<img src="https://img.shields.io/badge/FOCUS-WHITE--LABEL%20%7C%20REAL--TIME-0d1117?style=for-the-badge&labelColor=02569B" alt="Focus: white-label, real-time"><br>
+<img src="https://img.shields.io/badge/status-in%20production-2ea44f?style=flat-square&labelColor=30363d" alt="In production">
+<img src="https://img.shields.io/badge/tests-1200%2B-2ea44f?style=flat-square&labelColor=30363d" alt="1200+ tests">
+<img src="https://img.shields.io/badge/code-private-6e7681?style=flat-square&labelColor=30363d" alt="Private code">
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/TrusTa01/GooglePlay-clone-flutter">Google Play clone</a></b><br>
+<sub>Google Play Store in Flutter: an offline-first cache and storefronts driven by server config.</sub><br><br>
+<img src="https://img.shields.io/badge/FOCUS-OFFLINE--FIRST%20%7C%20ARCHITECTURE-0d1117?style=for-the-badge&labelColor=7c3aed" alt="Focus: offline-first, architecture"><br>
+<img src="https://img.shields.io/badge/tests-124-2ea44f?style=flat-square&labelColor=30363d" alt="124 tests">
+<img src="https://img.shields.io/badge/platforms-5-0969da?style=flat-square&labelColor=30363d" alt="5 platforms">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/TrusTa01/flutter-shelf-auth-module">Auth module</a></b><br>
+<sub>Sign-up and sign-in: a Flutter client and my own Dart backend, started with one Docker Compose command.</sub><br><br>
+<img src="https://img.shields.io/badge/FOCUS-AUTH%20%7C%20DART%20BACKEND-0d1117?style=for-the-badge&labelColor=ea580c" alt="Focus: auth, Dart backend"><br>
+<img src="https://img.shields.io/badge/backend%20tests-59-2ea44f?style=flat-square&labelColor=30363d" alt="59 backend tests">
+<img src="https://img.shields.io/badge/run-docker%20compose-0969da?style=flat-square&labelColor=30363d" alt="Docker Compose">
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/TrusTa01/job-finder-bot">Job search assistant</a></b><br>
+<sub>Watches job sources, screens vacancies with an LLM, drafts cover letters and reports to Telegram.</sub><br><br>
+<img src="https://img.shields.io/badge/FOCUS-LLM%20%7C%20AUTOMATION-0d1117?style=for-the-badge&labelColor=e11d48" alt="Focus: LLM, automation"><br>
+<img src="https://img.shields.io/badge/language-Python-0969da?style=flat-square&labelColor=30363d" alt="Python">
+<img src="https://img.shields.io/badge/runs-cron%20on%20a%20VPS-0969da?style=flat-square&labelColor=30363d" alt="Runs from cron on a VPS">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/TrusTa01/react-express-garden-shop">Garden shop</a></b><br>
+<sub>Online store: a React storefront and an Express API with catalog, cart and checkout.</sub><br><br>
+<img src="https://img.shields.io/badge/FOCUS-E--COMMERCE%20%7C%20REACT-0d1117?style=for-the-badge&labelColor=0d9488" alt="Focus: e-commerce, React"><br>
+<img src="https://img.shields.io/badge/backend%20tests-35-2ea44f?style=flat-square&labelColor=30363d" alt="35 backend tests">
+<a href="https://trusta01.github.io/react-express-garden-shop/"><img src="https://img.shields.io/badge/demo-live-0969da?style=flat-square&labelColor=30363d" alt="Live demo"></a>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/TrusTa01/portfolio-website">Portfolio website</a></b><br>
+<sub>My personal site in Russian and English, built with Astro and strict TypeScript.</sub><br><br>
+<img src="https://img.shields.io/badge/FOCUS-WEB%20%7C%20I18N-0d1117?style=for-the-badge&labelColor=9333ea" alt="Focus: web, i18n"><br>
+<a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/site-yuriyborovikov.com-0969da?style=flat-square&labelColor=30363d" alt="yuriyborovikov.com"></a>
+</td>
+</tr>
+</table>
 
-### Stack
+## Stack
 
-- **Mobile:** Flutter, Dart, BLoC / Cubit, Riverpod, auto_route, Drift, Kotlin for native plugins
-- **Backend:** Supabase, PostgreSQL, Supabase Edge Functions (Deno, TypeScript), Dart shelf, WebRTC with coturn
-- **Infrastructure:** Docker, GitHub Actions, HashiCorp Vault, Ansible, Linux servers
-- **Web:** React, TypeScript, Astro
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,supabase,postgres,deno,python,docker,githubactions,ansible,linux,react,ts,astro&perline=7" alt="Flutter, Dart, Kotlin, Supabase, PostgreSQL, Deno, Python, Docker, GitHub Actions, Ansible, Linux, React, TypeScript, Astro">
+</p>
+<p align="center">
+  <sub>Also: BLoC · Cubit · Riverpod · auto_route · Drift · Dart shelf · WebRTC · HashiCorp Vault</sub>
+</p>
 
-### Contacts
+## Contacts
 
-- Website: [yuriyborovikov.com](https://yuriyborovikov.com)
-- Telegram: [@yuriy_borovikov](https://t.me/yuriy_borovikov)
-- Resume on [hh.ru](https://hh.ru/resume/2e64c15cff0ede428d0039ed1f71656d683673)
+<p align="center">
+  <a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/Website-yuriyborovikov.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=02569B" alt="Website"></a>
+  <a href="https://t.me/yuriy_borovikov"><img src="https://img.shields.io/badge/Telegram-@yuriy__borovikov-0d1117?style=for-the-badge&logo=telegram&logoColor=white&labelColor=26A5E4" alt="Telegram"></a>
+  <a href="https://hh.ru/resume/2e64c15cff0ede428d0039ed1f71656d683673"><img src="https://img.shields.io/badge/hh.ru-Resume-0d1117?style=for-the-badge&labelColor=D6001C" alt="Resume on hh.ru"></a>
+</p>
