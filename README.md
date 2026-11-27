@@ -85,5 +85,5 @@ My main project is a [corporate messenger](https://github.com/TrusTa01/flutter-c
   <a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/Website-yuriyborovikov.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=02569B" alt="Website"></a>
   <a href="https://t.me/yuriy_borovikov"><img src="https://img.shields.io/badge/Telegram-@yuriy__borovikov-0d1117?style=for-the-badge&logo=telegram&logoColor=white&labelColor=26A5E4" alt="Telegram"></a>
   <a href="mailto:yuriy@yuriyborovikov.com"><img src="https://img.shields.io/badge/Email-yuriy@yuriyborovikov.com-0d1117?style=for-the-badge&labelColor=6e40c9" alt="Email: yuriy@yuriyborovikov.com"></a>
-  <a href="https://hh.ru/resume/2e64c15cff0ede428d0039ed1f71656d683673"><img src="https://img.shields.io/badge/hh.ru-Resume-0d1117?style=for-the-badge&labelColor=D6001C" alt="Resume on hh.ru"></a>
+  <a href="https://hh.ru/resume/eb78d5d0ff1138d7290039ed1f6b7630347432"><img src="https://img.shields.io/badge/hh.ru-Resume-0d1117?style=for-the-badge&labelColor=D6001C" alt="Resume on hh.ru"></a>
 </p>
