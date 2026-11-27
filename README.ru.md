@@ -7,11 +7,12 @@
 </picture>
 -->
 
+<p>
+  <a href="README.md"><img src="assets/lang/seg-en-off.svg" alt="English"></a><img src="assets/lang/seg-ru-on.svg" alt="Русский">
+</p>
+
 # Юрий Боровиков
 
-<p>
-  <img src="https://img.shields.io/badge/-%20-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" height="36" alt="Language"><a href="README.md"><img src="https://img.shields.io/badge/-English-30363d?style=for-the-badge" height="36" alt="English"></a><img src="https://img.shields.io/badge/-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-02569B?style=for-the-badge" height="36" alt="Русский">
-</p>
 
 Flutter-разработчик, раньше занимался фронтендом. Делаю мобильные приложения целиком: интерфейс, архитектуру, бэкенд и деплой.
 

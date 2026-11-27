@@ -7,11 +7,12 @@
 </picture>
 -->
 
+<p>
+  <img src="assets/lang/seg-en-on.svg" alt="English"><a href="README.ru.md"><img src="assets/lang/seg-ru-off.svg" alt="Русский"></a>
+</p>
+
 # Yuriy Borovikov
 
-<p>
-  <img src="https://img.shields.io/badge/-%20-30363d?style=for-the-badge&logo=googletranslate&logoColor=white" height="36" alt="Language"><img src="https://img.shields.io/badge/-English-02569B?style=for-the-badge" height="36" alt="English"><a href="README.ru.md"><img src="https://img.shields.io/badge/-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-30363d?style=for-the-badge" height="36" alt="Русский"></a>
-</p>
 
 Flutter developer with a frontend background. I build mobile apps end to end: UI, architecture, backend and deploy.
 
