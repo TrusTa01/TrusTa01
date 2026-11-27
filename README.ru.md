@@ -84,5 +84,6 @@ Flutter-разработчик, раньше занимался фронтенд
 <p align="center">
   <a href="https://yuriyborovikov.com"><img src="https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-yuriyborovikov.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=02569B" alt="Сайт"></a>
   <a href="https://t.me/yuriy_borovikov"><img src="https://img.shields.io/badge/Telegram-@yuriy__borovikov-0d1117?style=for-the-badge&logo=telegram&logoColor=white&labelColor=26A5E4" alt="Telegram"></a>
+  <a href="mailto:yuriy@yuriyborovikov.com"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-yuriy@yuriyborovikov.com-0d1117?style=for-the-badge&labelColor=6e40c9" alt="Почта: yuriy@yuriyborovikov.com"></a>
   <a href="https://hh.ru/resume/2e64c15cff0ede428d0039ed1f71656d683673"><img src="https://img.shields.io/badge/hh.ru-%D0%A0%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5-0d1117?style=for-the-badge&labelColor=D6001C" alt="Резюме на hh.ru"></a>
 </p>
