@@ -7,7 +7,10 @@
 </picture>
 -->
 
-# Юрий Боровиков
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
+  <img alt="Юрий Боровиков, Flutter-разработчик" src="assets/logo-on-light.svg" width="420">
+</picture>
 
 <p>
   <a href="README.md"><img src="assets/lang/seg-en-off.svg" alt="English"></a><img src="assets/lang/seg-ru-on.svg" alt="Русский">
