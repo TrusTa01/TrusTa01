@@ -1,11 +1,11 @@
-<img alt="Mobile App Development: from idea to release. Apps, backend and support" src="https://github.com/user-attachments/assets/155b4f15-b55f-4fa3-a944-02d7d43a447c" width="100%">
+<img alt="Разработка мобильных приложений: от идеи до релиза. Приложение, сервер, поддержка" src="https://github.com/user-attachments/assets/0280157e-e3ad-4d01-847d-da5aa34a1cf2" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
   <img alt="Юрий Боровиков, Flutter-разработчик" src="assets/logo-on-light.svg" width="420">
 </picture>
 
-<p align="center">
+<p>
   <a href="README.md"><img src="assets/lang/seg-en-off.svg" alt="English"></a><img src="assets/lang/seg-ru-on.svg" alt="Русский">
 </p>
 
