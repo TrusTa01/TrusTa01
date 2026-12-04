@@ -1,18 +1,11 @@
-<!-- Banner: put the files into assets/ and remove the comment markers around this block.
-     Two versions for dark and light theme. With one banner, use the same file in all three places.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="Yuriy Borovikov, Flutter Developer" src="assets/banner-dark.png" width="100%">
-</picture>
--->
+<img alt="Mobile App Development: from idea to release. Apps, backend and support" src="https://github.com/user-attachments/assets/155b4f15-b55f-4fa3-a944-02d7d43a447c" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
   <img alt="Yuriy Borovikov, Flutter developer" src="assets/logo-on-light.svg" width="420">
 </picture>
 
-<p>
+<p align="center">
   <img src="assets/lang/seg-en-on.svg" alt="English"><a href="README.ru.md"><img src="assets/lang/seg-ru-off.svg" alt="Русский"></a>
 </p>
 

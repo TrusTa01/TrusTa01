@@ -1,18 +1,11 @@
-<!-- Баннер: положить файлы в assets/ и убрать маркеры комментария вокруг этого блока.
-     Две версии для тёмной и светлой темы. Если баннер один, укажите один и тот же файл во всех трёх местах.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="Юрий Боровиков, Flutter-разработчик" src="assets/banner-dark.png" width="100%">
-</picture>
--->
+<img alt="Mobile App Development: from idea to release. Apps, backend and support" src="https://github.com/user-attachments/assets/155b4f15-b55f-4fa3-a944-02d7d43a447c" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
   <img alt="Юрий Боровиков, Flutter-разработчик" src="assets/logo-on-light.svg" width="420">
 </picture>
 
-<p>
+<p align="center">
   <a href="README.md"><img src="assets/lang/seg-en-off.svg" alt="English"></a><img src="assets/lang/seg-ru-on.svg" alt="Русский">
 </p>
 
